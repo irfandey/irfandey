@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">The loop never ends</title>
+  <desc id="desc">A chrome Y2K footer with serif typography and silver sparkles.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080A0F"/>
+      <stop offset="0.5" stop-color="#121720"/>
+      <stop offset="1" stop-color="#080A0F"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.25" stop-color="#8996A7"/>
+      <stop offset="0.48" stop-color="#F3F8FD"/>
+      <stop offset="0.68" stop-color="#5D6877"/>
+      <stop offset="1" stop-color="#DCE8F3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="180" rx="26" fill="url(#bg)" stroke="#5C6878" stroke-opacity="0.65"/>
+  <path d="M45 28 H1155" stroke="url(#chrome)" stroke-opacity="0.55"/>
+  <text x="600" y="91" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="43" font-style="italic" fill="url(#chrome)">The loop never ends.</text>
+  <text x="600" y="132" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" letter-spacing="4" fill="#9DAABD">LEARN / BUILD / SECURE / REPEAT</text>
+  <g fill="url(#chrome)">
+    <polygon points="246,57 251,75 269,80 251,85 246,103 241,85 223,80 241,75"/>
+    <polygon points="954,57 959,75 977,80 959,85 954,103 949,85 931,80 949,75"/>
+  </g>
+</svg>

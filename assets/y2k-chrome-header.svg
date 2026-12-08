@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Howdy, World Wide Web — Y2K chrome profile header</title>
+  <desc id="desc">Chrome editorial typography, a metallic orbital sphere, and silver sparkles on a dark background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07090D"/>
+      <stop offset="0.48" stop-color="#11151D"/>
+      <stop offset="1" stop-color="#080A0F"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#A9D4FF" stop-opacity="0.22"/>
+      <stop offset="0.52" stop-color="#7F96B5" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#080A0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#606B7A"/>
+      <stop offset="0.18" stop-color="#F8FBFF"/>
+      <stop offset="0.34" stop-color="#8D99A9"/>
+      <stop offset="0.52" stop-color="#E8F0F8"/>
+      <stop offset="0.72" stop-color="#586270"/>
+      <stop offset="0.88" stop-color="#D5E7F8"/>
+      <stop offset="1" stop-color="#747F8E"/>
+    </linearGradient>
+    <linearGradient id="chromeText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.18" stop-color="#A7B2C0"/>
+      <stop offset="0.34" stop-color="#F7FAFF"/>
+      <stop offset="0.50" stop-color="#626D7C"/>
+      <stop offset="0.66" stop-color="#E7F0F8"/>
+      <stop offset="0.82" stop-color="#8794A5"/>
+      <stop offset="1" stop-color="#F4F8FC"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="32%" cy="24%" r="78%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.13" stop-color="#BFD9F1"/>
+      <stop offset="0.28" stop-color="#657386"/>
+      <stop offset="0.43" stop-color="#E9F2FA"/>
+      <stop offset="0.57" stop-color="#252D39"/>
+      <stop offset="0.72" stop-color="#9BAFC4"/>
+      <stop offset="0.86" stop-color="#111720"/>
+      <stop offset="1" stop-color="#C7D8E8"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M 42 0 L 0 0 0 42" fill="none" stroke="#B7C6D8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="390" rx="30" fill="url(#background)"/>
+  <rect width="1200" height="390" rx="30" fill="url(#grid)"/>
+  <ellipse cx="975" cy="182" rx="275" ry="225" fill="url(#halo)"/>
+  <rect x="18" y="18" width="1164" height="354" rx="25" fill="none" stroke="url(#chrome)" stroke-width="1.4"/>
+  <path d="M44 62 V44 H62 M1138 44 H1156 V62 M44 328 V346 H62 M1138 346 H1156 V328" fill="none" stroke="#C8D4E2" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <g font-family="'Courier New', monospace" font-size="13" letter-spacing="2.8" fill="#9CAABD">
+    <text x="60" y="65">HUMAN@EARTH / PROFILE_001</text>
+    <text x="1140" y="65" text-anchor="end">Y2K → FUTURE</text>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="url(#chromeText)">
+    <text x="57" y="161" font-size="76" font-style="italic" letter-spacing="-2">Howdy,</text>
+    <text x="55" y="240" font-size="70" letter-spacing="-2.5">World Wide Web.</text>
+  </g>
+
+  <text x="61" y="291" font-family="'Courier New', monospace" font-size="13" letter-spacing="2.6" fill="#A9B7C9">SECURITY OPERATIONS · PRIVACY · CAPTURE THE FLAG</text>
+  <rect x="59" y="316" width="358" height="34" rx="17" fill="#11161E" stroke="#647184" stroke-opacity="0.7"/>
+  <circle cx="79" cy="333" r="4" fill="#C9E4FA" filter="url(#softGlow)"/>
+  <text x="94" y="338" font-family="'Courier New', monospace" font-size="12" letter-spacing="2" fill="#D5DFEA">ARCH-BASED / RUST / LINUX</text>
+
+  <g>
+    <circle cx="970" cy="188" r="105" fill="#05070A" opacity="0.45"/>
+    <circle cx="970" cy="180" r="94" fill="url(#orb)" stroke="#E7F0F8" stroke-opacity="0.5" stroke-width="1.4"/>
+    <ellipse cx="970" cy="180" rx="155" ry="48" transform="rotate(-18 970 180)" fill="none" stroke="url(#chrome)" stroke-width="4"/>
+    <ellipse cx="970" cy="180" rx="156" ry="50" transform="rotate(-18 970 180)" fill="none" stroke="#EEF6FF" stroke-opacity="0.18" stroke-width="1"/>
+    <ellipse cx="936" cy="145" rx="23" ry="13" transform="rotate(-28 936 145)" fill="#FFFFFF" opacity="0.24"/>
+    <path d="M913 220 C950 258 1014 258 1044 211" fill="none" stroke="#F4F8FD" stroke-opacity="0.24" stroke-width="2"/>
+  </g>
+
+  <g fill="url(#chrome)">
+    <polygon points="1090,70 1096,94 1120,100 1096,106 1090,130 1084,106 1060,100 1084,94"/>
+    <polygon points="835,270 839,285 854,289 839,293 835,308 831,293 816,289 831,285" opacity="0.8"/>
+    <polygon points="1115,272 1118,282 1128,285 1118,288 1115,298 1112,288 1102,285 1112,282" opacity="0.65"/>
+  </g>
+</svg>

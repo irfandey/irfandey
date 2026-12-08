@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" role="img" aria-label="Chrome divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#697586" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D8E2ED" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#697586" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FBFF"/>
+      <stop offset="0.45" stop-color="#7B8796"/>
+      <stop offset="1" stop-color="#D8E9F8"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 15 H1200" stroke="url(#line)" stroke-width="1"/>
+  <polygon points="600,3 604,11 612,15 604,19 600,27 596,19 588,15 596,11" fill="url(#metal)"/>
+  <circle cx="572" cy="15" r="1.6" fill="#AAB8C8"/>
+  <circle cx="628" cy="15" r="1.6" fill="#AAB8C8"/>
+</svg>
