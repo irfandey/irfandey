@@ -142,33 +142,12 @@ while (technology.keepsAdvancing()) {
 ## `$ github --telemetry --theme=matrix`
 
 <div align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=irfandey&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=7"
-    alt="GitHub profile trophies"
-    width="100%"
-  />
-  <br/><br/>
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=irfandey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&ring_color=00FF41"
-    alt="GitHub statistics"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=irfandey&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9"
-    alt="Most used languages"
-    height="165"
-  />
-  <br/>
+
   <img
     src="https://streak-stats.demolab.com?user=irfandey&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=C9D1D9&stroke=003B00"
     alt="GitHub contribution streak"
   />
-  <br/>
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=irfandey&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=003B00&hide_border=true&custom_title=CONTRIBUTION_ACTIVITY_STREAM"
-    alt="GitHub contribution activity graph"
-    width="100%"
-  />
+
 </div>
 
 ```console
