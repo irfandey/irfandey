@@ -104,26 +104,10 @@ fn main() -> ! {
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0B0E14&title_color=E7EDF4&icon_color=A9BDD2&text_color=9DAABD&ring_color=B9C9DA"
-    alt="GitHub statistics"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&hide_border=true&bg_color=0B0E14&title_color=E7EDF4&text_color=9DAABD"
-    alt="Most used languages"
-    height="165"
-  />
-  <br/>
-  <img
     src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0B0E14&ring=A9BDD2&fire=D8E7F5&currStreakNum=E7EDF4&sideNums=E7EDF4&currStreakLabel=A9BDD2&sideLabels=A9BDD2&dates=7F8C9E&stroke=28303C"
     alt="GitHub contribution streak"
   />
   <br/>
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0B0E14&color=A9BDD2&line=D8E2ED&point=FFFFFF&area=true&area_color=334155&hide_border=true&custom_title=CONTRIBUTION_SIGNAL"
-    alt="GitHub contribution activity graph"
-    width="100%"
-  />
 </div>
 
 <div align="center">
