@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/ARCH--BASED-11151C?style=flat-square&logo=archlinux&logoColor=B9D9F2" alt="Arch-based distro user"/>
     <img src="https://img.shields.io/badge/CODES_IN_RUST-11151C?style=flat-square&logo=rust&logoColor=E7EDF4" alt="Codes in Rust"/>
     <img src="https://img.shields.io/badge/HUMAN_ON_EARTH-11151C?style=flat-square&logo=planetscale&logoColor=C4D0DE" alt="Human on Earth"/>
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square&logo=github&label=FOLLOWERS&labelColor=11151C&color=768395" alt="GitHub followers"/>
+    <img src="https://img.shields.io/github/followers/irfandey?style=flat-square&logo=github&label=FOLLOWERS&labelColor=11151C&color=768395" alt="GitHub followers"/>
   </p>
 
   <a href="https://git.io/typing-svg">
